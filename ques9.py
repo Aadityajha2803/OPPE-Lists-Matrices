@@ -1,3 +1,10 @@
-side = int(input("Enter your side's length: "))
-area = int(side * side)
-print("Area of your square is: ", area)
+n = list(map(int, input().split()))
+
+sum0 = sum(n)
+mini = min(n)
+maxi = max(n)
+avg = float(sum(n) / len(n))
+print(sum0)
+print(mini)
+print(maxi)
+print(avg)
